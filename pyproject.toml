@@ -8,6 +8,7 @@ version = "0.1.1"
 description = "DTC-IS State and fate of Antarctic Ice Shelves module enables users to gain insights into the State and fate of Antarctic Ice Shelves using earth observation, in-situ and model reanalysis datasets."
 authors = [
     "Earthwave Ltd <info@earthwave.co.uk>",
+    "Noel Gourmelen <noel.gourmelen@ed.ac.uk>",
     "DTC-IS consortium <support@dtc-ice-sheets.org>",
 ]
 license = "MIT"

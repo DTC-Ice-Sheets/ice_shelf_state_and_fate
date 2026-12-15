@@ -12,6 +12,10 @@ authors:
   - name: "Earthwave Ltd"
     email: info@earthwave.co.uk
     website: "https://earthwave.co.uk/"
+  - given-names: Noel
+    family-names: Gourmelen
+    affiliation: University of Edinburgh
+    email: noel.gourmelen@ed.ac.uk
   - name: "DTC-IS consortium"
     email: support@dtc-ice-sheets.org
     website: "https://dtc-ice-sheets.org/"
