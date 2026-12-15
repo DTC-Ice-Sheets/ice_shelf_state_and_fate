@@ -6,7 +6,10 @@ build-backend = "poetry.core.masonry.api"
 name = "ice_shelf_state_and_fate"
 version = "0.1.1"
 description = "DTC-IS State and fate of Antarctic Ice Shelves module enables users to gain insights into the State and fate of Antarctic Ice Shelves using earth observation, in-situ and model reanalysis datasets."
-authors = ["Earthwave Ltd <info@earthwave.co.uk>"]
+authors = [
+    "Earthwave Ltd <info@earthwave.co.uk>",
+    "DTC-IS consortium <support@dtc-ice-sheets.org>",
+]
 license = "MIT"
 readme = "README.md"
 homepage = "https://github.com/dtc-ice-sheets/ice_shelf_state_and_fate"
